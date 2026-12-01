@@ -1,0 +1,39 @@
+# okkhi (GXIVISION-LS1M02) raw-V4L2 driver. Values cross-checked against
+# the connected unit (v4l2-ctl, live capture) - see README.md.
+/**:   # matches the node under any namespace
+  ros__parameters:
+    device: /dev/v4l/by-id/usb-VNV_USB_Camera-video-index0
+    # Full side-by-side frame. Stereo modes: 2560x720, 1280x480, 1280x360.
+    width: 2560
+    height: 720
+    fps: 30
+    fourcc: MJPG            # YUYV is 5 fps max at 2560x720
+    num_buffers: 4          # >= 2; 1 buffer halves the frame rate
+    left_frame_id: okkhi_left_optical_frame
+    right_frame_id: okkhi_right_optical_frame
+    # Per-resolution calibration (each mode has a different FOV).
+    # Empty = uncalibrated CameraInfo (K/P zero). package://, file:// and ~ accepted.
+    left_camera_info_url: "package://okkhi/config/calib/left_1280x720.yaml"
+    right_camera_info_url: "package://okkhi/config/calib/right_1280x720.yaml"
+    reopen_delay_s: 1.0
+    # Stamps: camera frame start (UVC PTS) mapped to host time through the
+    # SCR clock samples on the UVC metadata node. Removes the ~36 ms bridge
+    # + USB delay and the +-2 ms USB jitter. Empty = USB arrival time.
+    metadata_device: /dev/v4l/by-id/usb-VNV_USB_Camera-video-index1
+    # Added to every stamp: PTS (frame start) -> the instant the stamp should
+    # mean, e.g. mid-exposure. 0 = unmeasured; needs an LED or IMU reference.
+    stamp_offset_s: 0.0
+    # V4L2 controls, set with VIDIOC_S_CTRL at startup. Delete a line to
+    # leave that control unchanged (the device keeps the last app's value).
+    # auto_exposure 1 = manual, 3 = aperture priority (auto). Manual keeps
+    # 30 fps; auto dropped to ~25 fps in a dim room.
+    # exposure_time_absolute: NOT the UVC 100 us unit. Measured at 2560x720
+    # MJPG, gain 32: <= 1200 holds 30.0 fps, >= 1500 drops to 24.9 fps.
+    auto_exposure: 1
+    exposure_time_absolute: 300
+    gain: 32
+    white_balance_automatic: 1
+    brightness: 0
+    contrast: 34
+    saturation: 62
+    power_line_frequency: 1   # 50 Hz mains
