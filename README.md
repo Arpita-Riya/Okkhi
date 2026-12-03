@@ -46,7 +46,7 @@ x right, y down).
 ## Calibration
 
 `config/calib/` holds the calibration of one specific unit (1280x720 per
-eye, rational polynomial model). Another unit needs its own calibration
+eye, radial k1 k2 model, 2026-12-03). Another unit needs its own calibration
 files; without them the driver publishes raw images and zero CameraInfo,
 and the rectified topics stay off.
 

@@ -4,7 +4,8 @@
 // models okkhi's calibration can produce: rational_polynomial
 // (D = k1 k2 p1 p2 k3 k4 k5 k6) and plumb_bob (D = k1 k2 p1 p2 k3, treated
 // as rational with k4..k6 = 0). All geometry is computed in double: okkhi's
-// rational coefficients are large and nearly cancel (k2 ~ 123, k5 ~ 112).
+// rational coefficients were large and nearly cancelled (k2 ~ 123, k5 ~ 112,
+// 2026-12-01 calibration; the 2026-12-03 calibration is k1k2 plumb_bob).
 //
 // Conventions follow ROS / image_geometry:
 //   raw pixel     = pixel in the distorted camera image (K, D)
