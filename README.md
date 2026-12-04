@@ -4,7 +4,7 @@
 
 # okkhi
 
-**Raw frames in. Metric 3D out. Thirty times a second.**
+**Eyes That Measure**
 
 ROS 2 driver, C++/Python SDK and desktop GUI for the okkhi (GXIVISION-LS1M02) USB stereo
 camera: raw V4L2 capture, GPU depth, point clouds and 3D object detection.
@@ -29,9 +29,9 @@ camera: raw V4L2 capture, GPU depth, point clouds and 3D object detection.
 | If you want to… | read |
 |---|---|
 | see live depth on screen within minutes | [okkhi Explorer](#okkhi-explorer) |
-| publish depth and point clouds to a robot | [ROS 2 driver](#ros-2-driver) |
+| publish depth and point clouds  | [ROS 2 driver](#ros-2-driver) |
 | integrate the camera into C++ or Python software | [SDK](#sdk) |
-| work with a coloured 3D point cloud | [Point cloud](#point-cloud) |
+| work with a 3D point cloud | [Point cloud](#point-cloud) |
 | know how far and how accurately it measures | [Range and accuracy](#range-and-accuracy) |
 | locate people and objects in 3D | [3D object detection](#3d-object-detection) |
 
