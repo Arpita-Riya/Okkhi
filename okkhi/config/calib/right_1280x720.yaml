@@ -1,0 +1,20 @@
+image_width: 1280
+image_height: 720
+camera_name: okkhi_right
+camera_matrix:
+  rows: 3
+  cols: 3
+  data: [986.7114393, 0, 586.1808144, 0, 989.0738206, 305.1613163, 0, 0, 1]
+distortion_model: plumb_bob
+distortion_coefficients:
+  rows: 1
+  cols: 5
+  data: [-0.5137235202, 0.2779262116, 0.003683813129, 0.0030395406, 0]
+rectification_matrix:
+  rows: 3
+  cols: 3
+  data: [0.9996574477, -0.001307338591, -0.02613959002, 0.001277399171, 0.999998509, -0.001162032278, 0.02614107022, 0.001128243531, 0.9996576271]
+projection_matrix:
+  rows: 3
+  cols: 4
+  data: [948.8092797, 0, 634.1997833, -81.09502291, 0, 948.8092797, 310.375618, 0, 0, 0, 1, 0]
