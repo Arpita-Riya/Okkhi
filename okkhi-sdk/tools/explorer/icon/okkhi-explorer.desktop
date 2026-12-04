@@ -1,0 +1,9 @@
+[Desktop Entry]
+Type=Application
+Name=okkhi Explorer
+Comment=okkhi stereo camera: depth, point cloud, detection, calibration
+Exec=okkhi-explorer
+Icon=okkhi-explorer
+Terminal=false
+StartupWMClass=okkhi-explorer
+Categories=Graphics;Engineering;

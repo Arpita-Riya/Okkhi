@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- okkhi app icon: a cartoon stereo camera whose two lenses are eyes. -->
+<svg xmlns="http://www.w3.org/2000/svg" width="512" height="512" viewBox="0 0 512 512">
+  <rect x="16" y="16" width="480" height="480" rx="112" fill="#FF4FAB"/>
+  <!-- mount -->
+  <rect x="226" y="370" width="60" height="52" rx="14" fill="#2A1C2B"/>
+  <rect x="176" y="410" width="160" height="30" rx="15" fill="#2A1C2B"/>
+  <!-- body -->
+  <rect x="44" y="140" width="424" height="244" rx="110" fill="#2A1C2B"/>
+  <!-- status LED -->
+  <circle cx="256" cy="158" r="8" fill="#FF69B4"/>
+  <!-- left eye -->
+  <circle cx="160" cy="262" r="94" fill="#FF69B4"/>
+  <circle cx="160" cy="262" r="78" fill="#FFFFFF"/>
+  <circle cx="176" cy="270" r="42" fill="#1A0F1A"/>
+  <circle cx="192" cy="250" r="14" fill="#FFFFFF"/>
+  <circle cx="164" cy="290" r="6" fill="#FFFFFF"/>
+  <!-- right eye -->
+  <circle cx="352" cy="262" r="94" fill="#FF69B4"/>
+  <circle cx="352" cy="262" r="78" fill="#FFFFFF"/>
+  <circle cx="368" cy="270" r="42" fill="#1A0F1A"/>
+  <circle cx="384" cy="250" r="14" fill="#FFFFFF"/>
+  <circle cx="356" cy="290" r="6" fill="#FFFFFF"/>
+  <!-- smile -->
+  <path d="M 232 352 Q 256 370 280 352" fill="none" stroke="#FF69B4" stroke-width="9" stroke-linecap="round"/>
+</svg>
